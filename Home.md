@@ -172,6 +172,8 @@ c("ID",	"Input Read Pairs",	"Both Surviving",	"Forward Only",	"Reverse Only",	"D
 
 ```
 
+![](https://github.com/RJEGR/Cancer_sete_T_assembly/blob/main/trimmomatic_pct.png){ width=10% }
+
 ### 3) Test genome-guide assembly (hisat2)
 
 3.1) Concatenate forward and reverse reads in a single batch
