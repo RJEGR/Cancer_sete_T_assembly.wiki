@@ -1,5 +1,12 @@
-__TOC__
-
+# Main
+- [1) Make a quick view of the meta data:](#1--make-a-quick-view-of-the-meta-data-)
+- [2) Run Trimmomatic](#2--run-trimmomatic)
+- [3) Test genome-guide assembly (hisat2)](#3--test-genome-guide-assembly--hisat2-)
+- [4) StringTie](#4--stringtie)
+  * [4.1) Assembly quality](#41--assembly-quality)
+  * [4.2) Transrate](#42--transrate)
+- [5) Annotation](#5--annotation)
+- [6) Quantification](#6--quantification)
 
 
 ### 1) Make a quick view of the meta data:
